@@ -30,9 +30,9 @@ I am actively learning and building with these technologies — my projects belo
 
 <div align="center">
 
-![Mohamed's GitHub stats](https://github-readme-stats.vercel.app/api?username=moHeno0&show_icons=true&theme=tokyonight&hide_border=true)
+![Mohamed's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=moHeno0&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=moHeno0&layout=compact&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=moHeno0&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
